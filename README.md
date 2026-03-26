@@ -1,2 +1,5 @@
-# random-fact-2026-03-26T06-22-06.527Z-118random-fact-2026-03-26T06-22-06.527Z-118
-"Daily unique fact: " + steps.code.$return_value.fact
+# Daily Random Fact
+
+Mars is the home of Olympus Mons, the largest known volcano in our solar system
+
+*Generated on 2026-03-26T06:22:07.846Z*
